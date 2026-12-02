@@ -26,8 +26,8 @@ const my = [{favourite : [null,null,null,{fruit : { is : "Apple"}}]}]
 console.log(my[0].favourite[3].fruit.is)
 
 const num = {
-    frist : [null,16],
+    first : [null,16],
     second : [null,null,16]
 }
 
-console.log(num.frist[1] + num.second[2])
+console.log(num.first[1] + num.second[2])
